@@ -1,0 +1,16 @@
+{
+  "name": "Omni Chain Trading Center INC",
+  "short_name": "Omni Chain",
+  "lang": "de-DE",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#f5f4ed",
+  "theme_color": "#263126",
+  "icons": [
+    {
+      "src": "assets/icons/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
